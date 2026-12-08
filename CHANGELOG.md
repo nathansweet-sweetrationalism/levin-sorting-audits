@@ -20,3 +20,7 @@ First public release.
   - `compare_results.py`, `requirements-audit.txt` and `lean-toolchain` added.
   - The Crossref contact address is now read from `CROSSREF_MAILTO` and is no longer hard-coded.
 - `codex-audit/`: rights-filtered, with every kept file byte-identical to the private original.
+
+## 2026-12-08 — deterministic claim audit component
+
+Added `deterministic-claim-audit/` with a v0.3.0 engine, pinned evidence, 16 regression tests, independent C oracle and reference JSON. Its full interactive reading package is v0.3.3. Earlier DOI releases and original audit files remain unchanged. A stale README checksum introduced by post-v1.0.1 commit `131bdfc6a8e1dac8aba67d58ee81dc5936d334ec` was identified by comparing that commit to the release (README-only diff) and checking the original bytes. The root manifest has been updated for the new README and component. Fresh-clone whole-repository validation is required before merging; no automatic Zenodo release is requested.

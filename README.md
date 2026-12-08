@@ -16,6 +16,10 @@ This repository holds two separately run, machine-checkable audits of the mathem
 | [`tools/check_quotes.py`](tools/check_quotes.py) | Confirms every quotation in `CROSS_AUDIT.md` is present in its pinned source |
 | [`PROVENANCE.md`](PROVENANCE.md) | How this public release was derived from the two private bundles, with their SHA-256 |
 
+## December 2026: deterministic claim audit
+
+The [Deterministic Claim Audit](deterministic-claim-audit/) is a separately versioned research-software component (engine v0.3.0), testing the corrected December source record. Read the [documentary article](https://sweetrationalism.com/articles/epistemology/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/), [mathematical companion](https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/) and [complete interactive and executable research package v0.3.3](https://sweetrationalism.com/wp-content/uploads/2026/12/deterministic-claim-audit-v0.3.3.zip). See the component's [citation record](deterministic-claim-audit/CITATION.cff) and [related article archives](deterministic-claim-audit/RELATED_ARTICLES.md). Its independent DOI deposit is pending; the November archive's DOI below identifies the original cross-audit.
+
 ## Verify
 
 ```bash
