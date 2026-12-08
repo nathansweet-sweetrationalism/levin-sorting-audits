@@ -19,7 +19,7 @@ The saved result records 23,436 counterexamples in 63,637 inverted exchanges, al
 - [`results.json`](results.json): machine-readable reference.
 - [`tests/test_audit.py`](tests/test_audit.py): sixteen regression tests, including negative controls.
 - [`sources/manifest.json`](sources/manifest.json): pinned source identities and the fish projection rule. The projection is from stored per-species predictions/errors, not raw specimen measurements.
-- [`CITATION.cff`](CITATION.cff): cite this component by exact commit until its own deposit DOI is issued.
+- [`CITATION.cff`](CITATION.cff): cite this component using its published version DOI.
 - [Earlier published technical response](https://sweetrationalism.com/articles/epistemology/joel-dietz-audit-nathan-sweet-bubble-sort-response/) ([archived version](https://doi.org/10.5281/zenodo.24151128)).
 
 ## Published reading editions and research record
@@ -29,7 +29,7 @@ The saved result records 23,436 counterexamples in 63,637 inverted exchanges, al
 - [Complete research package v0.3.3 (ZIP)](https://sweetrationalism.com/wp-content/uploads/2026/12/deterministic-claim-audit-v0.3.3.zip) — interactive offline article, scientific figures, engine, tests, source records and reference outputs. The software component itself remains engine v0.3.0.
 - [Article archives and version relationships](RELATED_ARTICLES.md).
 
-Verify this component with `sha256sum -c SHA256SUMS` before running the tests. Its independent DOI is pending; the new component is not the November cross-audit and does not inherit its DOI.
+Verify this component with `sha256sum -c SHA256SUMS` before running the tests. Its published citation is [software version DOI](https://doi.org/10.5281/zenodo.24982511) · [concept DOI](https://doi.org/10.5281/zenodo.24982510); [immutable tagged source](https://github.com/nathansweet-sweetrationalism/levin-sorting-audits/tree/deterministic-claim-audit-v0.3.0/deterministic-claim-audit). The new component is not the November cross-audit and does not inherit its DOI. The [documentary article](https://doi.org/10.5281/zenodo.24982434) and [mathematical companion](https://doi.org/10.5281/zenodo.24982455) have their own DOI records.
 
 ## Rights and provenance
 
