@@ -1,0 +1,84 @@
+{
+  "commit": "d699b9617a29e3f0107c2b3f52c1398ccbabbf48",
+  "files": {
+    "LICENSE": {
+      "bytes": 1802,
+      "git_blob_sha1": "ab0798292458e4669cba9c8e8078b1a1088ac221",
+      "local": "sources/LICENSE",
+      "sha256": "86137ddaa607b8ad3d2bfcc1136a8ac462d63138dd61ee1bc2cd3ad697c5a341",
+      "url": "https://raw.githubusercontent.com/fractastical/morpholib/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/LICENSE"
+    },
+    "docs/SUBSTACK_LEVIN_LATENT_SPACE_ARTICLE.md": {
+      "bytes": 53429,
+      "git_blob_sha1": "8e9748962b0e696d311b41709b08df09095c2348",
+      "local": "sources/docs/SUBSTACK_LEVIN_LATENT_SPACE_ARTICLE.md",
+      "sha256": "6d2a77024d59a238013d0bb490650e383fb67b8451c8fd7e7e4c95e1bdce516f",
+      "url": "https://raw.githubusercontent.com/fractastical/morpholib/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/docs/SUBSTACK_LEVIN_LATENT_SPACE_ARTICLE.md"
+    },
+    "docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md": {
+      "bytes": 27917,
+      "git_blob_sha1": "f91b7d53b9d2343c82b0fbb5f3bf8929d7087c4b",
+      "local": "sources/docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md",
+      "sha256": "fe1f204fd421aecc8af21c778fd7abc8af036a0abd78cc72a447f545f1a6384d",
+      "url": "https://raw.githubusercontent.com/fractastical/morpholib/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md"
+    },
+    "models/2020-kriegman-xenobot-evolutionary-biobots.py": {
+      "bytes": 126768,
+      "git_blob_sha1": "a8a4953c09ef79970f7016df044249f4d08e84a3",
+      "local": "sources/models/2020-kriegman-xenobot-evolutionary-biobots.py",
+      "sha256": "ea9dad82946cd76c9f357d2cb94eb06dbfef505a6f3febffb0fb0a92139d7580",
+      "url": "https://raw.githubusercontent.com/fractastical/morpholib/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/models/2020-kriegman-xenobot-evolutionary-biobots.py"
+    },
+    "nanopubs/thompson_predictions/np_thompson_blind-test-outcome-2026-10-22.trig": {
+      "bytes": 13609,
+      "git_blob_sha1": "817f8cc1e7a6d515f63a8dae6529ff7b071b1317",
+      "local": "sources/nanopubs/thompson_predictions/np_thompson_blind-test-outcome-2026-10-22.trig",
+      "sha256": "89ebae33311aa416f3dd2c042b5a8bd877587e8f3d9d5421715ec3bc35c62c4b",
+      "url": "https://raw.githubusercontent.com/fractastical/morpholib/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/nanopubs/thompson_predictions/np_thompson_blind-test-outcome-2026-10-22.trig"
+    },
+    "sorting-morphogenesis/audit_platonic_space_claims.py": {
+      "bytes": 33030,
+      "git_blob_sha1": "e8694e3a7638d88450cecab04dce3aafcdbb5d48",
+      "local": "sources/sorting-morphogenesis/audit_platonic_space_claims.py",
+      "sha256": "89324dfd981d9cde9ceca19a1821516a880ae5ff2ee973ffc811cb2d2adadaa4",
+      "url": "https://raw.githubusercontent.com/fractastical/morpholib/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/sorting-morphogenesis/audit_platonic_space_claims.py"
+    },
+    "sorting-morphogenesis/figures/platonic_claims_ablation_metrics.json": {
+      "bytes": 945,
+      "git_blob_sha1": "439eb7f0c3f34231b99ba5d6f6bdad97e5b879f5",
+      "local": "sources/sorting-morphogenesis/figures/platonic_claims_ablation_metrics.json",
+      "sha256": "410e5909779e9008c159f60000107d13a44863ed7660b92dca1f6719d12ce008",
+      "url": "https://raw.githubusercontent.com/fractastical/morpholib/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/sorting-morphogenesis/figures/platonic_claims_ablation_metrics.json"
+    },
+    "sorting-morphogenesis/figures/zhang_2025_validation_benchmarks.csv": {
+      "bytes": 1870,
+      "git_blob_sha1": "4c27115a959531970b80aadfecd5b59653b43c1c",
+      "local": "sources/sorting-morphogenesis/figures/zhang_2025_validation_benchmarks.csv",
+      "sha256": "39d73ecd1fbac650aed824ab08d3e8530ac4bca029c282fc7fd7a13f4c095a16",
+      "url": "https://raw.githubusercontent.com/fractastical/morpholib/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/sorting-morphogenesis/figures/zhang_2025_validation_benchmarks.csv"
+    },
+    "sorting-morphogenesis/validate_kymograph_and_paper.py": {
+      "bytes": 42939,
+      "git_blob_sha1": "eb5a0e7ab5e16c6ae4b78ed3cc13b7d0f0470562",
+      "local": "sources/sorting-morphogenesis/validate_kymograph_and_paper.py",
+      "sha256": "f9ba922514790bf98c0fe1dd632f7daa807c004d0abc1b81353f327f7c6eeaf9",
+      "url": "https://raw.githubusercontent.com/fractastical/morpholib/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/sorting-morphogenesis/validate_kymograph_and_paper.py"
+    },
+    "thompson/score_blind_predictions.py": {
+      "bytes": 24647,
+      "git_blob_sha1": "055ba16b75c5b6cbcbe5e125075856edb6ed7524",
+      "local": "sources/thompson/score_blind_predictions.py",
+      "sha256": "c69fb15841b13af2f2baf6c977e3f49bc5c4314f56b314d882801522fb6e84e2",
+      "url": "https://raw.githubusercontent.com/fractastical/morpholib/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/thompson/score_blind_predictions.py"
+    },
+    "thompson_blind_test_results.json": {
+      "git_blob_sha1": "5676758e7f640048614c59bd4e951de6d9f887d0",
+      "projection": "fixtures/fish_h2_cal_projection.json",
+      "projection_rule": "per_species with tau < 50 and BDmax_over_SL; species, tau, err_full30_cal, err_nearest_cal, err_consensus_cal; original hypotheses retained; source blob reported by GitHub connector; full blob recheck available online",
+      "projection_sha256": "fd85090e47a7d67118400a8c063648438b5f273dbd7aa945dfaebfcac1f21201",
+      "url": "https://raw.githubusercontent.com/fractastical/morpholib/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/thompson_blind_test_results.json"
+    }
+  },
+  "repository": "fractastical/morpholib",
+  "retrieved": "2026-12-07 America/Detroit"
+}

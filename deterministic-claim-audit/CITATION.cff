@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite the exact version of this deterministic audit."
+title: "Deterministic Claim Audit: Dietz case study"
+type: software
+version: "0.3.0"
+authors:
+  - family-names: Sweet
+    given-names: Nathan
+    orcid: "https://orcid.org/0009-0005-2364-0312"
+repository-code: "https://github.com/nathansweet-sweetrationalism/levin-sorting-audits"
+url: "https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/"
+license: MIT

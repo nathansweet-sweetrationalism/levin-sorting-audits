@@ -1,0 +1,335 @@
+{
+  "benchmarks": {
+    "equal_displayed_values": 0,
+    "illustrative_thresholds_pct": {
+      "0": 0,
+      "1": 7,
+      "10": 12,
+      "15": 13,
+      "35": 14,
+      "5": 12
+    },
+    "interpretation": "No preregistered tolerance established here. Displayed inputs are rounded; use reported errors for sensitivity. Not a rerun of upstream simulations.",
+    "literal_status_count": 14,
+    "records": [
+      {
+        "id": "fig4a_bubble_swaps",
+        "published": "2448.8",
+        "recomputed_from_rounded_values_pct": "0.514538",
+        "reported_relative_error_pct": "0.51",
+        "reproduced_displayed": "2461.4"
+      },
+      {
+        "id": "fig4a_insertion_swaps",
+        "published": "2482.8",
+        "recomputed_from_rounded_values_pct": "0.861930",
+        "reported_relative_error_pct": "0.86",
+        "reproduced_displayed": "2461.4"
+      },
+      {
+        "id": "fig4a_selection_swap_ratio",
+        "published": "11.06",
+        "recomputed_from_rounded_values_pct": "0.271248",
+        "reported_relative_error_pct": "0.26",
+        "reproduced_displayed": "11.09"
+      },
+      {
+        "id": "fig4b_bubble_step_speedup",
+        "published": "1.5",
+        "recomputed_from_rounded_values_pct": "4.000000",
+        "reported_relative_error_pct": "3.84",
+        "reproduced_displayed": "1.56"
+      },
+      {
+        "id": "fig4b_insertion_step_speedup",
+        "published": "2.03",
+        "recomputed_from_rounded_values_pct": "0.492611",
+        "reported_relative_error_pct": "0.41",
+        "reproduced_displayed": "2.04"
+      },
+      {
+        "id": "fig4b_selection_step_overhead",
+        "published": "1.17",
+        "recomputed_from_rounded_values_pct": "0.854701",
+        "reported_relative_error_pct": "0.84",
+        "reproduced_displayed": "1.18"
+      },
+      {
+        "id": "fig5c_selection_immovable_f3",
+        "published": "3.0",
+        "recomputed_from_rounded_values_pct": "2.333333",
+        "reported_relative_error_pct": "2.22",
+        "reproduced_displayed": "2.93"
+      },
+      {
+        "id": "fig5c_bubble_immovable_f3",
+        "published": "5.5",
+        "recomputed_from_rounded_values_pct": "0.545455",
+        "reported_relative_error_pct": "0.61",
+        "reproduced_displayed": "5.47"
+      },
+      {
+        "id": "fig7a_bubble_dg_f3",
+        "published": "0.37",
+        "recomputed_from_rounded_values_pct": "34.054054",
+        "reported_relative_error_pct": "34.11",
+        "reproduced_displayed": "0.496"
+      },
+      {
+        "id": "fig7b_insertion_dg_mean",
+        "published": "1.14",
+        "recomputed_from_rounded_values_pct": "1.315789",
+        "reported_relative_error_pct": "1.33",
+        "reproduced_displayed": "1.125"
+      },
+      {
+        "id": "fig8a_unique_chimera_peak_agg",
+        "published": "0.645",
+        "recomputed_from_rounded_values_pct": "1.550388",
+        "reported_relative_error_pct": "1.49",
+        "reproduced_displayed": "0.635"
+      },
+      {
+        "id": "fig8d_duplicate_chimera_final_agg",
+        "published": "0.69",
+        "recomputed_from_rounded_values_pct": "0.289855",
+        "reported_relative_error_pct": "0.29",
+        "reproduced_displayed": "0.688"
+      },
+      {
+        "id": "fig9_cross_purpose_bi_sortedness",
+        "published": "73.73",
+        "recomputed_from_rounded_values_pct": "2.156517",
+        "reported_relative_error_pct": "2.16",
+        "reproduced_displayed": "75.32"
+      },
+      {
+        "id": "fig9_cross_purpose_hierarchy",
+        "published": "42.5",
+        "recomputed_from_rounded_values_pct": "11.694118",
+        "reported_relative_error_pct": "11.71",
+        "reproduced_displayed": "47.47"
+      }
+    ],
+    "status": "EXECUTION_NOT_ACCEPTANCE"
+  },
+  "clustering": {
+    "N_normalization": "39/80",
+    "fixed_40_40_N80": "39/79",
+    "four_cell_exhaustive_mean": "1/3",
+    "iid_N_normalization": "79/160",
+    "iid_fair": "1/2",
+    "stable_sort_example": {
+      "adjacency_after": "0",
+      "adjacency_before": "2/3",
+      "after": [
+        [
+          1,
+          "B"
+        ],
+        [
+          1,
+          "S"
+        ],
+        [
+          2,
+          "B"
+        ],
+        [
+          2,
+          "S"
+        ]
+      ],
+      "before": [
+        [
+          2,
+          "B"
+        ],
+        [
+          1,
+          "B"
+        ],
+        [
+          2,
+          "S"
+        ],
+        [
+          1,
+          "S"
+        ]
+      ]
+    },
+    "status": "BASELINE_REQUIRES_ASSUMPTIONS"
+  },
+  "fish": {
+    "alpha": "0.01",
+    "direction": "full30 lower median error; superiority not established at alpha=.01",
+    "median_consensus": "0.092706055173",
+    "median_full30": "0.038344403085",
+    "median_nearest": "0.039993472299",
+    "n": 1122,
+    "one_sided_p_normal_approx": "0.060681987015",
+    "registered_H2_pass": false,
+    "relative_reduction_pct": "4.123345934",
+    "scope": "calibrated BDmax/SL, tau < 50 Myr; not raw specimen reprocessing or a replication",
+    "signed_rank_W_plus": "596369/2",
+    "status": "REVERSED_DESCRIPTIVE_DIRECTION"
+  },
+  "inversion": {
+    "C_cross_check": true,
+    "C_per_exchange_records_checked": 63637,
+    "I_after": 0,
+    "I_before": 3,
+    "after": [
+      1,
+      2,
+      3
+    ],
+    "before": [
+      3,
+      2,
+      1
+    ],
+    "delta": -3,
+    "enumeration": {
+      "adjacent": {
+        "cases": 17203,
+        "uphill_or_flat": 0,
+        "violates_minus_one": 0
+      },
+      "duplicate_domain": {
+        "cases": 4635,
+        "uphill_or_flat": 0,
+        "violates_minus_one": 2637
+      },
+      "nonadjacent": {
+        "cases": 41799,
+        "uphill_or_flat": 0,
+        "violates_minus_one": 20799
+      }
+    },
+    "status": "REFUTED_IF_UNRESTRICTED; ADJACENT_THEOREM_PRESERVED",
+    "upstream_selection_range": [
+      -35,
+      -1
+    ]
+  },
+  "scores": {
+    "different_likelihood_positive_control": {
+      "failure": "2/5",
+      "success": "6/5"
+    },
+    "equal_likelihood_bayes_factors": {
+      "failure": "1",
+      "success": "1"
+    },
+    "means": [
+      {
+        "exact_mean_pct": "5429/70",
+        "inputs": [
+          "667/10",
+          "27/2",
+          "173/2",
+          "961/10",
+          "95",
+          "95",
+          "901/10"
+        ],
+        "rounded_mean_pct": "77.6"
+      },
+      {
+        "exact_mean_pct": "881/10",
+        "inputs": [
+          "100",
+          "81/2",
+          "100",
+          "961/10",
+          "95",
+          "95",
+          "901/10"
+        ],
+        "rounded_mean_pct": "88.1"
+      }
+    ],
+    "scope": "conditional mathematical result, not measured Bayes factors for Dietz or Levin",
+    "score_direction": {
+      "interior_score_examples": [
+        {
+          "corrected": "40",
+          "delta": "-10",
+          "observed": "50"
+        },
+        {
+          "corrected": "50",
+          "delta": "0",
+          "observed": "50"
+        },
+        {
+          "corrected": "60",
+          "delta": "10",
+          "observed": "50"
+        }
+      ],
+      "scope": "logical countermodels on a stipulated 0\u2013100 scale; not estimates of the actual audit bias",
+      "zero_floor_examples": [
+        {
+          "corrected": "0",
+          "observed": "0"
+        },
+        {
+          "corrected": "10",
+          "observed": "0"
+        }
+      ]
+    },
+    "status": "ARITHMETIC_REPRODUCED; CAUSAL_INFERENCE_UNDERDETERMINED_IF_LIKELIHOODS_MATCH"
+  },
+  "source_integrity": {
+    "fish_projection_sha256_checked": true,
+    "full_blobs_checked": 10,
+    "full_fish_blob_verified_locally": false
+  },
+  "two_rulers": {
+    "adjacent_drops": [
+      1,
+      2
+    ],
+    "after": [
+      2,
+      1,
+      4,
+      3
+    ],
+    "before": [
+      2,
+      4,
+      1,
+      3
+    ],
+    "inversions": [
+      3,
+      2
+    ],
+    "scope": "Adjacent swap, no frozen cells, same ascending objective; the operational metric changes without a rise in total inversions."
+  },
+  "upstream_commit": "d699b9617a29e3f0107c2b3f52c1398ccbabbf48",
+  "version": "0.3.0",
+  "xenobot": {
+    "centers_and_grid_maxima": {
+      "35": [
+        35
+      ],
+      "65": [
+        65
+      ],
+      "80": [
+        80
+      ]
+    },
+    "compacted_at_65": "222",
+    "eta_at_65": "18.5",
+    "floor_daughter_generations_at_65": 4,
+    "scope": "explicit schematic sweep; no conclusion about separate Stokes simulations or wet-lab optimum",
+    "status": "PARAMETER_STIPULATION"
+  }
+}
