@@ -48,3 +48,25 @@ jobs:
             claude-audit/results/
             tools/check_quotes_result.json
           retention-days: 90
+
+  deterministic-claim-audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Verify component checksums, offline C cross-check, and upstream blobs
+        working-directory: deterministic-claim-audit
+        run: |
+          sha256sum -c SHA256SUMS
+          sh run-linux.sh --cross-check --summary > /tmp/dietz-results.json
+          cmp results.json /tmp/dietz-results.json
+          sh run-linux.sh --cross-check --verify-upstream --summary > /tmp/dietz-online.json
+      - name: Upload deterministic-claim-audit verification outputs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: deterministic-claim-audit-results
+          path: |
+            /tmp/dietz-results.json
+            /tmp/dietz-online.json
+          retention-days: 90
